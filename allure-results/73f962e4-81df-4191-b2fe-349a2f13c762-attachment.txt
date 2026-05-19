@@ -1,0 +1,4 @@
+Dialog message: Product added.
+Dialog message: Product added.
+Dialog message: Product added.
+Dialog message: Product added.

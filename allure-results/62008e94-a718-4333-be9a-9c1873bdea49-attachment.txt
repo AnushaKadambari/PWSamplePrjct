@@ -1,0 +1,9 @@
+200
+{
+  id: 9223372036854776000,
+  category: { id: 17, name: 'string' },
+  name: 'Puppy',
+  photoUrls: [ 'string' ],
+  tags: [ { id: 0, name: 'cutie' }, { id: 1, name: 'mini' } ],
+  status: 'available'
+}

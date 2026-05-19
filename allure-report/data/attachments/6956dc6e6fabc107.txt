@@ -1,0 +1,1 @@
+File downloaded path.....C:\Workspace\PWSamplePrjct\test-results\.playwright-artifacts-12\6f1ce365-5d1d-4934-bca6-15c6614b6b9e

@@ -1,0 +1,14 @@
+{
+    "products":[ 
+        
+        {
+            "ProductName": "Samsung galaxy s6"
+        },
+         {
+            "ProductName": "Nokia lumia 1520"
+        },
+         {
+            "ProductName": "Nexus 6" 
+        }
+    ]
+}
