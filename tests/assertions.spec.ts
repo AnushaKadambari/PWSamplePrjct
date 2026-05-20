@@ -10,10 +10,10 @@ await expect(page).toHaveURL(/blogspot/)
 await expect(page).toHaveTitle(/Testing/)
 await expect(page).not.toHaveTitle(/Playwright/)
 
-//await expect(page.locator('h6')).toBeVisible()
+await expect(page.locator('h6')).toBeVisible()
 //If it fails, will not execute remaining steps
 //To coontinue with, use soft assert
-const pageHeading = page.locator('h1')
+//const pageHeading = page.locator('h1')
 
 await expect(pageHeading).toBeVisible()
 
